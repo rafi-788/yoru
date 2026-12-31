@@ -10,6 +10,18 @@ YORU aims to make complex on-chain lending activity more transparent and actiona
 
 ---
 
+## Official Project Organisation
+
+YORU's development, public project information and ongoing updates are managed through its dedicated GitHub organisation.
+
+For the official project repository and further information, visit:
+
+**[YORU — DeFi Liquidation Intelligence](https://github.com/YORU-DeFi-Liquidation-Intelligence)**
+
+This personal repository serves as an introduction to the project. The official organisation is the central home for YORU.
+
+---
+
 ## About YORU
 
 Decentralised lending markets operate continuously, with billions in digital assets supplied, borrowed and used as collateral.
@@ -73,12 +85,3 @@ This repository serves as the public-facing home of the project. Proprietary dev
 
 **NOTHING STAYS HIDDEN.**
 
-## Official Project Organisation
-
-YORU's development, public project information and ongoing updates are managed through its dedicated GitHub organisation.
-
-For the official project repository and further information, visit:
-
-**[YORU — DeFi Liquidation Intelligence](https://github.com/YORU-DeFi-Liquidation-Intelligence)**
-
-This personal repository serves as an introduction to the project. The official organisation is the central home for YORU.
